@@ -27,14 +27,14 @@ EOF
 # Terminal 2: Admin UI
 osascript <<EOF
 tell application "Terminal"
-  do script "export PATH=${NODE_DIR}:\\\$PATH && cd '${PROJECT_DIR}/exchange/admin' && echo '=== Admin UI (:${ADMIN_PORT}) ===' && npm run dev -- --port ${ADMIN_PORT}"
+  do script "export PATH=${NODE_DIR}:\$PATH && cd '${PROJECT_DIR}/exchange/admin' && echo '=== Admin UI (:${ADMIN_PORT}) ===' && npm run dev -- --port ${ADMIN_PORT}"
 end tell
 EOF
 
 # Terminal 3: Client UI
 osascript <<EOF
 tell application "Terminal"
-  do script "export PATH=${NODE_DIR}:\\\$PATH && cd '${PROJECT_DIR}/client' && echo '=== Client UI (:${CLIENT_PORT}) ===' && npm run dev -- --port ${CLIENT_PORT}"
+  do script "export PATH=${NODE_DIR}:\$PATH && cd '${PROJECT_DIR}/client' && echo '=== Client UI (:${CLIENT_PORT}) ===' && npm run dev -- --port ${CLIENT_PORT}"
 end tell
 EOF
 
