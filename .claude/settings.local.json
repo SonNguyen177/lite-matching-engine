@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(uv sync:*)",
+      "Bash(uv run:*)",
+      "Bash(npm create:*)",
+      "Bash(npm -v)",
+      "Read(//Users/bobby/.nvm/versions/node/**)",
+      "Bash(brew list:*)",
+      "Read(//usr/local/opt/**)",
+      "Bash(npm --version)",
+      "Bash(ls /usr/local/opt/node*/bin/node)",
+      "Read(//opt/homebrew/**)",
+      "Bash(export PATH=\"/usr/local/Cellar/node@20/20.20.2/bin:$PATH\")",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(./run.sh)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(npx --version)",
+      "Bash(npx @playwright/mcp@latest --help)",
+      "Bash(./stop.sh)"
+    ]
+  }
+}

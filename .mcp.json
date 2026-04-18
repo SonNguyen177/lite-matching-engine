@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "/usr/local/Cellar/node@20/20.20.2/bin/npx",
+      "args": ["@playwright/mcp@latest"],
+      "env": {
+        "PATH": "/usr/local/Cellar/node@20/20.20.2/bin:/usr/bin:/bin"
+      }
+    }
+  }
+}
